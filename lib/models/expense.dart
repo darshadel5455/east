@@ -7,7 +7,7 @@ final formatter = DateFormat.yMd();
 
 enum Category { food, travel, leisure, work }
 
-// test
+// test 2
 const categoryIcons = {
   Category.food: Icons.dinner_dining,
   Category.leisure: Icons.movie,
